@@ -1,0 +1,2 @@
+# beam-shear-predictor1
+SHEAR BEHAVIOUR OF STAINLESS STEEL BEAMS
